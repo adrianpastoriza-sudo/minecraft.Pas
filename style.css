@@ -1,0 +1,142 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #171717;
+    color: white;
+}
+
+header {
+    background: #303030;
+    text-align: center;
+    padding: 25px;
+    border-bottom: 5px solid #55aa35;
+}
+
+header h1 {
+    color: #65c74b;
+    font-size: 40px;
+    letter-spacing: 3px;
+}
+
+header p {
+    margin-top: 10px;
+}
+
+nav {
+    background: #252525;
+    padding: 18px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #65c74b;
+}
+
+.hero {
+    min-height: 450px;
+    background:
+        linear-gradient(rgba(0,0,0,.4), rgba(0,0,0,.75)),
+        url("https://images.unsplash.com/photo-1607513746994-51f730a44832?w=1600");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+}
+
+.hero h2 {
+    font-size: 55px;
+    color: #72d34e;
+    text-shadow: 3px 3px black;
+}
+
+.hero p {
+    font-size: 20px;
+    margin-top: 15px;
+}
+
+.container {
+    width: 90%;
+    max-width: 1150px;
+    margin: 40px auto;
+}
+
+.container h2 {
+    color: #72d34e;
+    margin-bottom: 20px;
+}
+
+.container p {
+    line-height: 1.7;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 22px;
+}
+
+.card {
+    background: #292929;
+    padding: 15px;
+    border: 2px solid #414141;
+    border-radius: 8px;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    border-color: #65c74b;
+}
+
+.card img {
+    width: 100%;
+    height: 240px;
+    object-fit: contain;
+    background: #383838;
+    border-radius: 5px;
+    margin-bottom: 12px;
+}
+
+.card h3 {
+    color: #72d34e;
+    margin-bottom: 10px;
+}
+
+.card p {
+    line-height: 1.5;
+}
+
+footer {
+    background: #252525;
+    text-align: center;
+    padding: 22px;
+    margin-top: 40px;
+    color: #aaa;
+}
+
+@media (max-width: 600px) {
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    .hero h2 {
+        font-size: 35px;
+    }
+}
